@@ -1,0 +1,24 @@
+# --- Secrets: NEVER commit real keys ---
+# Copy tracing.env.example to tracing.env and put real keys there only.
+tracing.env
+.env
+*.env
+!*.env.example
+!langfuse.env.example
+!langsmith.env.example
+
+# --- Python ---
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- Runtime output (personal data: transcripts, traces, scores) ---
+traces/
+interviews/
+
+# --- OS / editor ---
+.DS_Store
+*.log
+.idea/
+.vscode/

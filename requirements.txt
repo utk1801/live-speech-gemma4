@@ -1,0 +1,9 @@
+# Live speech demo — core deps (Python 3.12 required, see run.sh)
+# Install PortAudio first:  brew install portaudio
+# Kokoro is OPTIONAL and in requirements-kokoro.txt — a Kokoro install
+# failure must never block the demo (it falls back to macOS `say`).
+sounddevice>=0.4.6
+numpy>=1.26
+# NOTE: no `requests` — voice_demo.py talks to Ollama via urllib (stdlib)
+faster-whisper>=1.0.0
+soundfile>=0.12

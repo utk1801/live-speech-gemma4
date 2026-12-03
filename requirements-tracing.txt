@@ -1,0 +1,6 @@
+# Optional cloud tracing (local JSONL tracing needs nothing).
+# Langfuse is the chosen backend; LangSmith remains supported as a
+# fallback if only its keys are set (see voice_demo.py backend order).
+# Install once:  .venv/bin/pip install -r requirements-tracing.txt
+langfuse>=3
+langsmith>=0.2
